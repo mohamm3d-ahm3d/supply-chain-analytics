@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset is large and downloaded separately per README
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Generated artifacts
+data/processed/*.csv
+data/processed/*.joblib
+!data/processed/.gitkeep
+
+.streamlit/secrets.toml
